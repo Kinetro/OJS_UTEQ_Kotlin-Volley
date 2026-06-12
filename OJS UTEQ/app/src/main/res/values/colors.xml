@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="uteq_green">#FF2E7D32</color>
+    <color name="uteq_green_dark">#FF1B5E20</color>
+    <color name="uteq_green_light">#FF4CAF50</color>
+    <color name="uteq_green_accent">#FF66BB6A</color>
+    <color name="uteq_background">#FFF5F5F5</color>
+    <color name="uteq_card_background">#FFFFFFFF</color>
+    <color name="uteq_text_primary">#FF212121</color>
+    <color name="uteq_text_secondary">#FF757575</color>
+    <color name="uteq_divider">#FFE0E0E0</color>
+</resources>

@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.OJSUTEQ" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/uteq_green</item>
+        <item name="colorPrimaryDark">@color/uteq_green_dark</item>
+        <item name="colorAccent">@color/uteq_green_accent</item>
+        <item name="android:statusBarColor">@color/uteq_green_dark</item>
+        <item name="android:windowBackground">@color/uteq_background</item>
+    </style>
+
+    <style name="Theme.OJSUTEQ" parent="Base.Theme.OJSUTEQ" />
+
+    <style name="UTEQCardStyle">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/uteq_card_background</item>
+    </style>
+
+    <style name="UTEQButtonStyle">
+        <item name="backgroundTint">@color/uteq_green</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:padding">12dp</item>
+    </style>
+</resources>
